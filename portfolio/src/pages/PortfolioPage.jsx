@@ -11,6 +11,7 @@ import {
   Linkedin,
   Mail,
   MapPin,
+  Phone,
   Send,
   Sparkles,
 } from '../components/Icons';
@@ -23,6 +24,10 @@ import {
   projects,
   skills,
   skillCategories,
+  experience,
+  education,
+  certifications,
+  achievements,
   milestones,
 } from '../data/portfolio';
 import ContactForm from '../components/ContactForm';
@@ -94,13 +99,13 @@ export default function App() {
             <h1>
               Hi, I’m Priyanshu
               <br />
-              <span className="hero-gradient-text">Full-Stack Developer &</span>
+              <span className="hero-gradient-text">MERN Stack &</span>
               <br />
-              <span className="hero-white-text">AI Enthusiast</span>
+              <span className="hero-white-text">Generative AI Developer</span>
             </h1>
 
             <p className="hero-subtitle">
-              Building modern web experiences and intelligent applications.
+              {profile.role} — {profile.intro}
             </p>
 
             <div className="actions">
@@ -325,7 +330,7 @@ export default function App() {
                   'Prompt Engineering',
                   'RAG Workflows',
                   'AI Agents',
-                  'OpenAI & Gemini API',
+                  'OpenAI, Gemini & OpenRouter',
                 ].map((x) => (
                   <button key={x}>
                     <BrainCircuit size={16} />
@@ -372,6 +377,69 @@ export default function App() {
                   </Reveal>
                 ))}
               </div>
+
+              <div className="resume-details-grid">
+                <Reveal className="detail-card">
+                  <p className="eyebrow">// Professional Experience</p>
+                  <div className="detail-stack">
+                    {experience.map((exp) => (
+                      <div className="detail-item" key={exp.role}>
+                        <div className="detail-head">
+                          <h3>{exp.role}</h3>
+                          <span>{exp.subtitle}</span>
+                        </div>
+                        <ul className="detail-list">
+                          {exp.points.map((pt) => (
+                            <li key={pt}>{pt}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </Reveal>
+
+                <Reveal className="detail-card">
+                  <p className="eyebrow">// Education</p>
+                  <div className="detail-stack">
+                    {education.map((edu) => (
+                      <div className="detail-item" key={edu.degree}>
+                        <div className="detail-head">
+                          <h3>{edu.institution}</h3>
+                          <span>{edu.location}</span>
+                        </div>
+                        <p className="detail-sub">{edu.degree} — {edu.details}</p>
+                        {edu.coursework && (
+                          <p className="detail-meta">Coursework: {edu.coursework}</p>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </Reveal>
+
+                <Reveal className="detail-card">
+                  <p className="eyebrow">// Certifications</p>
+                  <ul className="detail-list">
+                    {certifications.map((cert) => (
+                      <li key={cert.name}>
+                        <strong>{cert.name}</strong>
+                        {cert.issuer ? ` — ${cert.issuer}` : ''}
+                        {cert.year ? ` (${cert.year})` : ''}
+                      </li>
+                    ))}
+                  </ul>
+                </Reveal>
+
+                <Reveal className="detail-card">
+                  <p className="eyebrow">// Hackathons & Recognition</p>
+                  <ul className="detail-list">
+                    {achievements.map((item) => (
+                      <li key={item.title}>
+                        <strong>{item.title}:</strong> {item.detail}
+                      </li>
+                    ))}
+                  </ul>
+                </Reveal>
+              </div>
             </div>
           </div>
         </section>
@@ -411,7 +479,7 @@ export default function App() {
                     <br />
                     JOSHI
                   </b>
-                  <span>FULL STACK / AI</span>
+                  <span>MERN / FULL-STACK / AI</span>
                 </div>
               </Reveal>
             </div>
@@ -438,6 +506,9 @@ export default function App() {
                 <div className="socials">
                   <a href={'mailto:' + profile.email}>
                     <Mail /> {profile.email}
+                  </a>
+                  <a href={'tel:' + profile.phone.replace(/\s+/g, '')}>
+                    <Phone /> {profile.phone}
                   </a>
                   <a href={profile.github} target="_blank" rel="noreferrer">
                     <Github /> GitHub <ArrowUpRight />
