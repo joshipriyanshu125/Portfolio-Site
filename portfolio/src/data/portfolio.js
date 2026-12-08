@@ -1,202 +1,374 @@
-
+// Public profile details supplied by Priyanshu Joshi.
+// Project covers are illustrative artwork or previews of the live projects.
 export const profile = {
   name: 'Priyanshu Joshi',
-  role: 'MERN Stack Developer | Full-Stack Developer | Generative AI',
+  firstName: 'Priyanshu',
+  headline: ['MERN developer &', 'AI enthusiast'],
+  description: 'Final-year Computer Science student building AI-powered full-stack web apps.',
   location: 'Bhimtal, Uttarakhand, India',
   phone: '+91 9105131502',
+  portrait: '/images/priyanshu-portrait.png',
+  portraitAlt: 'Portrait of Priyanshu Joshi',
   email: 'joshipriyanshu125@gmail.com',
-  github: 'https://github.com/joshipriyanshu125',
-  linkedin: 'https://linkedin.com/in/priyanshu-joshi0105',
-  portfolio: 'https://portfolio-liart-two-pud1w3533c.vercel.app',
-  summary: 'MERN Stack Developer and final-year B.Tech Computer Science student specializing in AI-powered full-stack web applications. Built 4 production-style projects with 20+ REST API endpoints, JWT authentication, LLM integration, an autonomous multi-source research pipeline, and a 3D mobile virtual-lab app. Skilled in React.js, Node.js, Express.js, MongoDB, Generative AI, prompt engineering, and RAG.',
-  intro: 'Final-year B.Tech CS student specializing in AI-powered full-stack web applications & MERN development.',
-  focus: 'Generative AI, Prompt Engineering, RAG & LLM Integration',
-  resume: '/Priyanshu_Joshi_Resume.pdf'
-};
-
-export const education = [
-  {
-    institution: 'Birla Institute of Applied Sciences',
-    location: 'Bhimtal, India',
-    degree: 'Bachelor of Technology in Computer Science and Engineering',
-    details: 'CGPA: 7.3/10 (Expected 2027)',
-    coursework: 'Data Structures & Algorithms, Database Management Systems, Operating Systems, Computer Networks, Object-Oriented Programming, Software Engineering'
+  socials: {
+    linkedin: 'https://www.linkedin.com/in/priyanshu-joshi0105',
+    github: 'https://github.com/joshipriyanshu125',
   },
-  {
-    institution: 'St. Lawrence Sr. Sec. School',
-    location: 'Haldwani, Uttarakhand',
-    degree: 'Senior Secondary (Class XII), CBSE',
-    details: '86% (2023)'
-  },
-  {
-    institution: 'St. Lawrence Sr. Sec. School',
-    location: 'Haldwani, Uttarakhand',
-    degree: 'Secondary (Class X), CBSE',
-    details: '88% (2021)'
-  }
-];
-
-export const experience = [
-  {
-    role: 'Web Developer Intern',
-    company: 'InternCareerPath',
-    duration: '6 Weeks',
-    subtitle: 'InternCareerPath | 6 Weeks',
-    points: [
-      'Designed and developed 2 web projects during a 6-week internship and earned a Letter of Recommendation for the quality of work.'
-    ]
-  },
-  {
-    role: 'Independent Full-Stack Developer',
-    subtitle: 'Project Experience',
-    points: [
-      'Designed and developed 4 production-style full-stack and mobile applications using the MERN stack, React Native, REST APIs, JWT authentication, and MongoDB.',
-      'Built 20+ REST API endpoints, role-based access controls, database schemas, and responsive interfaces; integrated LLM-powered features across resume, e-commerce, and research applications.'
-    ]
-  }
-];
-
-export const skills = [
-  ['React.js', 'Interfaces that feel fast and considered'],
-  ['Node.js', 'Reliable server-side applications & RESTful APIs'],
-  ['Express.js', 'Clean REST API design, JWT & RBAC'],
-  ['MongoDB', 'MongoDB Atlas, Mongoose & NoSQL data modeling'],
-  ['Tailwind CSS', 'Purposeful visual systems & responsive design'],
-  ['Redux Toolkit', 'Predictable client-side state management'],
-  ['Generative AI', 'LLM APIs, Prompt Engineering, RAG & OpenRouter'],
-  ['JavaScript', 'Primary language for full-stack delivery'],
-  ['React Native', '3D virtual labs & cross-platform mobile (Expo)'],
-  ['Three.js', 'Interactive 3D scenes & physics simulation'],
-  ['Python', 'AI experimentation, scripting & automation'],
-  ['Git / GitHub', 'Versioned delivery, Vercel & Render deployments']
-];
-
-export const skillCategories = {
-  Languages: ['JavaScript', 'Python', 'Java', 'SQL'],
-  Frontend: ['React.js', 'React Native', 'HTML5', 'CSS3', 'Tailwind CSS', 'Redux Toolkit', 'React Router', 'Vite', 'Responsive Design'],
-  Backend: ['Node.js', 'Express.js', 'RESTful APIs', 'JWT', 'Authentication', 'Authorization', 'Role-Based Access Control'],
-  Databases: ['MongoDB', 'MongoDB Atlas', 'Mongoose', 'MySQL', 'NoSQL'],
-  'AI / Generative AI': ['LLM APIs', 'Prompt Engineering', 'RAG', 'AI Agents', 'LLM Integration', 'OpenAI API', 'Gemini API', 'OpenRouter'],
-  'Tools & Deployment': ['Git', 'GitHub', 'Postman', 'Cloudinary', 'Expo', 'three.js', 'Vercel', 'Render', 'VS Code'],
-  'Core Concepts': ['Data Structures & Algorithms', 'OOP', 'DBMS', 'Operating Systems', 'Computer Networks', 'Software Development'],
-  'Soft Skills': ['Leadership', 'Team Collaboration', 'Problem Solving', 'Communication', 'Adaptability']
+  contactText: 'Have a web app idea, an AI experiment, or an opportunity to collaborate? Let’s connect.',
 };
 
 export const projects = [
   {
-    id: '01',
-    title: 'LabVR — 3D Virtual Labs',
-    kind: 'EdTech + 3D Simulation',
-    stackHeader: 'React Native (Expo), three.js, react-three-fiber, react-native-svg, AsyncStorage',
-    description: 'A fully offline NCERT virtual-lab app (Classes 8–12) built with 3D lab benches and 3 SVG instruments (stopwatch, metre scale, balance), including a complete Class 11 Physics lab on an inclined plane, paired with a teacher web portal for unlocking experiments and auto-scoring.',
-    stack: ['React Native (Expo)', 'three.js', 'react-three-fiber', 'react-native-svg', 'AsyncStorage'],
-    features: [
-      '3D Lab Benches, 3 SVG Instruments (Stopwatch, Metre Scale, Balance) & Class 11 Inclined Plane Lab',
-      'Least-Count & Sig-Fig Rules with Seeded Instrument Errors (Zero Error, Parallax, Stopwatch Lag)',
-      'Real-Time Physics Engine (Fixed 1/240s Integrator, Energy Accounting) & Least-Squares Graphs',
-      'Fault-Tracing Closing Report (Angle, Acceleration, Friction) & Teacher Auto-Scoring Web Portal'
-    ],
-    github: [
-      { label: 'App', url: 'https://github.com/Aditya7pandey/ACEout' },
-      { label: 'Web', url: 'https://github.com/joshipriyanshu125/ACEout_Web' }
-    ],
-    accent: 'emerald'
+    id: 'taskflow',
+    name: 'TaskFlow',
+    icon: 'notebook',
+    headline: 'A connected task workspace that brings lists, calendars, and real-time progress into focus.',
+    description: 'Built across Weeks 2–3, TaskFlow combines authenticated task management with list and calendar views, a task status overview, and real-time updates. The React/Vite frontend connects to a Node.js and Express backend using MongoDB, Redis, and Socket.IO.',
+    role: 'Full-Stack Developer',
+    year: '2026',
+    image: '/images/taskflow.svg',
+    imageAlt: 'Illustrative overview of TaskFlow with task cards, a calendar, and progress indicators',
+    aspectRatio: '4 / 3',
+    url: 'https://taskflow-frontend-blond.vercel.app/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/TaskFlow',
+    weekLabel: 'Weeks 2–3',
+    technologies: ['React', 'Vite', 'Node.js', 'Express', 'MongoDB', 'Redis', 'Socket.IO'],
+    imageCaption: 'Illustrative project overview',
   },
   {
-    id: '02',
-    title: 'AI-Powered Gen-Z Fashion E-Commerce Platform',
-    kind: 'AI-Powered Commerce',
-    stackHeader: 'React.js, Node.js, Express.js, MongoDB, Redux Toolkit, Cloudinary, Tailwind CSS',
-    description: 'A MERN fashion storefront covering 7 core workflows—product discovery, authentication, cart, checkout, order tracking, reviews, and admin management—with Redux Toolkit, Cloudinary, JWT authorization, and an AI shopping assistant.',
-    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Redux Toolkit', 'Cloudinary', 'Tailwind CSS', 'JWT'],
-    features: [
-      '7 Core Workflows (Discovery, Auth, Cart, Checkout, Order Tracking, Reviews & Admin Management)',
-      'AI Shopping Assistant using LLM APIs for Conversational Product Discovery & Recommendations',
-      'Redux Toolkit State Management, Cloudinary Media Handling & JWT-Based Authorization',
-      'Responsive React.js + Tailwind CSS UI & Mongoose Data Modeling'
-    ],
-    github: [
-      { label: 'GitHub', url: 'https://github.com/joshipriyanshu125/e-commerce' }
-    ],
-    accent: 'blue'
+    id: 'weather-dashboard',
+    name: 'Weather Dashboard',
+    icon: 'chart',
+    headline: 'City forecasts, personal favorites, and weather insights in one responsive dashboard.',
+    description: 'Built across Weeks 4–5 with React/Vite, Node.js, Express, and MongoDB. OpenWeatherMap powers city search, geolocation, and hourly and five-day forecasts, while Recharts visualizes weather trends. JWT authentication supports per-user favorites, alongside weather insights, alerts, and dark and light themes.',
+    role: 'Full-Stack Developer',
+    year: '2026',
+    image: '/images/weather-dashboard.svg',
+    imageAlt: 'Illustrative overview of Weather Dashboard with cloud artwork and sample forecast charts',
+    aspectRatio: '4 / 3',
+    url: 'https://weather-application-frontend-seven.vercel.app/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/Weather-Application',
+    weekLabel: 'Weeks 4–5',
+    technologies: ['React', 'Vite', 'Node.js', 'Express', 'MongoDB', 'OpenWeatherMap', 'Recharts', 'JWT'],
+    imageCaption: 'Illustrative project overview',
   },
   {
-    id: '03',
-    title: 'AI Resume Analyzer & Resume Builder',
-    kind: 'AI + Full Stack',
-    stackHeader: 'React.js, Node.js, Express.js, MongoDB, OpenRouter, REST APIs',
-    description: 'An AI resume platform with ATS scoring, missing-skill detection, keyword optimization, job-role matching, and resume rewriting backed by 10+ secured REST APIs and 4 MongoDB collections.',
-    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'OpenRouter', 'REST APIs', 'JWT'],
-    features: [
-      'ATS Scoring, Missing-Skill Detection, Keyword Optimization, Job-Role Matching & Rewriting',
-      '10+ Secured REST APIs with JWT for Resume Parsing, Editing, Analysis & Version Management',
-      '4 Modeled MongoDB Collections for Resumes, Versions & Analysis Results',
-      'OpenRouter LLMs Converting Resume & JD Data into Contextual ATS Recommendations'
-    ],
-    github: [
-      { label: 'GitHub', url: 'https://github.com/joshipriyanshu125/resume_analyzer' }
-    ],
-    accent: 'cyan'
+    id: 'portfolio',
+    name: 'Personal Portfolio',
+    icon: 'code',
+    headline: 'A considered space for my work, built with responsive layouts and thoughtful interactions.',
+    description: 'Built in Week 6 with React and Vite, this frontend-only portfolio brings together responsive pages, dark and light themes with persistent preferences, keyboard interactions, and a motion-led visual language. It presents the projects from the six-week repository without a backend.',
+    role: 'Frontend Developer',
+    year: '2026',
+    image: '/images/portfolio.svg',
+    imageAlt: 'Illustrative overview of the personal portfolio with a charcoal interface and portrait',
+    aspectRatio: '4 / 3',
+    url: '',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/Portfolio-Site',
+    weekLabel: 'Week 6',
+    technologies: ['React', 'Vite', 'HTML5', 'CSS3', 'JavaScript'],
+    imageCaption: 'Illustrative project overview',
   },
   {
-    id: '04',
-    title: 'Council Hub',
-    kind: 'MERN Platform',
-    stackHeader: 'MongoDB, Express.js, React.js, Node.js, REST APIs',
-    description: 'A full-stack counselling platform connecting students and counsellors through registration, appointment booking, record management, and remote sessions.',
-    stack: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'REST APIs'],
-    features: [
-      'Role-Based Auth & Authorization for students and counsellors',
-      'Real-Time Chat & 1:1 Audio/Video Sessions for remote counselling',
-      'Integrated Online Meeting & Booking Workflows',
-      '5 Entity Schemas (Users, Appointments, Sessions, Records, Messages)'
-    ],
-    github: [
-      { label: 'GitHub', url: 'https://github.com/joshipriyanshu125/student-counselling' }
-    ],
-    accent: 'violet'
+    id: 'deep-research',
+    name: 'Deep Research AI',
+    icon: 'sparkles',
+    headline: 'Autonomous research that turns a question into a citation-backed report.',
+    description: 'A full-stack platform that converts a natural-language question into a citation-backed report through a six-stage pipeline: planning, multi-source search, content extraction, claim analysis, independent verification, and synthesis. Seven search sources and a confidence-scored evidence engine ground every answer.',
+    role: 'AI & Full-Stack Developer',
+    year: '2026',
+    image: '/images/deep-research.jpg',
+    imageAlt: 'Screenshot of the Deep Research AI access screen',
+    aspectRatio: '4 / 3',
+    url: 'https://deep-research-ai-wine.vercel.app/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/deep_research_ai',
+    weekLabel: 'AI Agent',
+    technologies: ['React', 'Vite', 'Node.js', 'Express', 'MongoDB Atlas', 'Gemini API', 'JWT'],
+    imageCaption: 'Live project preview',
   },
   {
-    id: '05',
-    title: 'DeepResearch AI — Autonomous Research Platform',
-    kind: 'Autonomous AI Agent + Full Stack',
-    stackHeader: 'React.js (Vite), Node.js, Express.js, MongoDB Atlas, Gemini API, JWT',
-    description: 'Built and deployed a full-stack platform that converts a natural-language question into a citation-backed report through a 6-stage pipeline: planning, multi-source search, content extraction, claim analysis, independent verification, and synthesis.',
-    stack: ['React.js (Vite)', 'Node.js', 'Express.js', 'MongoDB Atlas', 'Gemini API', 'JWT', 'react-three-fiber'],
-    features: [
-      '6-Stage Pipeline (Planning, Search, Content Extraction, Claim Analysis, Verification, Synthesis)',
-      '7 Search Sources (Tavily, Serper, DuckDuckGo, Google News, Wikipedia, OpenAlex, Crossref)',
-      'Evidence Engine with Confidence-Scored Claims & Parallel In-Memory Job Queue',
-      'JWT Auth (Access + Refresh Tokens, Axios Auto-Refresh), REST APIs, Polling & Glassmorphism Dashboard'
-    ],
-    github: [
-      { label: 'GitHub', url: 'https://github.com/joshipriyanshu125/deep_research_ai' }
-    ],
-    accent: 'amber'
-  }
+    id: 'waretrack',
+    name: 'WareTrack Logistics',
+    icon: 'layers',
+    headline: 'A 3D freight journey and a scene-first warehouse operations console.',
+    description: 'A full-stack logistics experience with a scroll-driven Three.js landing page and an authenticated warehouse yard console covering inventory, shipments, sites, notifications, and activity. An Express + Socket.IO simulation engine keeps every truck, dock, forklift, and shipment live.',
+    role: 'Full-Stack Developer',
+    year: '2026',
+    image: '/images/waretrack.jpg',
+    imageAlt: 'Screenshot of the WareTrack Logistics home page with a 3D warehouse scene',
+    aspectRatio: '4 / 3',
+    url: 'https://3d-warehouse-app-topaz.vercel.app/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/3d-Warehouse-App',
+    weekLabel: '3D + Full-Stack',
+    technologies: ['React', 'TypeScript', 'Vite', 'Three.js', 'React Three Fiber', 'Tailwind CSS', 'Express', 'Socket.IO'],
+    imageCaption: 'Live project preview',
+  },
+  {
+    id: 'orbitguard',
+    name: 'ORBITGUARD AI',
+    icon: 'shield',
+    headline: 'Autonomous space situational awareness and collision-risk intelligence.',
+    description: 'An enterprise-grade space traffic management platform that ingests live public orbital data, propagates 2,000+ objects with SGP4, screens conjunctions, and scores collision risk. Five autonomous AI agents coordinate mission planning while keeping a human in the loop before any maneuver.',
+    role: 'AI & Full-Stack Developer',
+    year: '2026',
+    image: '/images/orbitguard.jpg',
+    imageAlt: 'Screenshot of the ORBITGUARD AI mission control dashboard',
+    aspectRatio: '4 / 3',
+    url: 'https://orbitguard-one.vercel.app/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/ORBITGUARD-',
+    weekLabel: 'AI + Aerospace',
+    technologies: ['React', 'TypeScript', 'CesiumJS', 'FastAPI', 'Python', 'MongoDB Atlas', 'SGP4', 'AI Agents'],
+    imageCaption: 'Live project preview',
+  },
+  {
+    id: 'atelier',
+    name: 'Atelier E-Commerce',
+    icon: 'shopping-bag',
+    headline: 'A considered fashion storefront with AI-assisted discovery.',
+    description: 'A MERN fashion storefront covering seven core workflows — product discovery, authentication, cart, checkout, order tracking, reviews, and admin management — with Redux Toolkit state, Cloudinary media handling, JWT authorization, and an AI shopping assistant.',
+    role: 'Full-Stack Developer',
+    year: '2026',
+    image: '/images/atelier.jpg',
+    imageAlt: 'Screenshot of the Atelier fashion storefront home page',
+    aspectRatio: '4 / 3',
+    url: 'https://e-commerce-eosin-one-13.vercel.app/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/e-commerce',
+    weekLabel: 'E-Commerce',
+    technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'Redux Toolkit', 'Cloudinary', 'Tailwind CSS', 'JWT'],
+    imageCaption: 'Live project preview',
+  },
+  {
+    id: 'resume-analyzer',
+    name: 'AI Resume Analyzer',
+    icon: 'sparkles',
+    headline: 'ATS scoring and AI-guided rewriting in one focused workspace.',
+    description: 'An AI resume platform with ATS scoring, missing-skill detection, keyword optimization, job-role matching, and resume rewriting. The React frontend talks to secured REST APIs backed by MongoDB collections for resumes, versions, and analysis results.',
+    role: 'AI & Full-Stack Developer',
+    year: '2026',
+    image: '/images/resume-analyzer.jpg',
+    imageAlt: 'Screenshot of the AI Resume Analyzer landing page',
+    aspectRatio: '4 / 3',
+    url: 'https://resume-analyzer1-zeta.vercel.app/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/resume_analyzer',
+    weekLabel: 'AI + Full-Stack',
+    technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'OpenRouter', 'REST APIs', 'JWT'],
+    imageCaption: 'Live project preview',
+  },
+  {
+    id: 'council-hub',
+    name: 'Council Hub',
+    icon: 'message',
+    headline: 'A secure counselling platform connecting students with professional counsellors.',
+    description: 'A full-stack counselling platform with role-based authentication, appointment booking, record management, notifications, feedback, and protected student–counsellor communication. Students and counsellors each get dedicated workflows, from requesting a session to reviewing outcomes.',
+    role: 'Full-Stack Developer',
+    year: '2026',
+    image: '/images/counselling.jpg',
+    imageAlt: 'Screenshot of the Council Hub sign-in screen',
+    aspectRatio: '4 / 3',
+    url: 'https://student-counselling-virid.vercel.app/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/student-counselling',
+    weekLabel: 'MERN Platform',
+    technologies: ['MongoDB', 'Express', 'React', 'Node.js', 'REST APIs', 'JWT'],
+    imageCaption: 'Live project preview',
+  },
+  {
+    id: 'aceout',
+    name: 'ACEout Virtual Labs',
+    icon: 'flask',
+    headline: 'NCERT experiments on a phone, with teacher tools that keep every lab on track.',
+    description: 'A virtual lab system where students run NCERT experiments on mobile while schools assign labs, track completions, and host quizzes from a web admin panel. Built with an Expo app, a React admin console, and an Express + PostgreSQL backend with a built-in voice assistant.',
+    role: 'Full-Stack Developer',
+    year: '2026',
+    image: '/images/aceout.svg',
+    imageAlt: 'Illustrative overview of ACEout virtual labs with a phone bench and a teacher dashboard',
+    aspectRatio: '4 / 3',
+    url: '',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/ACEout_Web',
+    weekLabel: 'EdTech + Mobile',
+    technologies: ['React Native', 'Expo', 'Three.js', 'React', 'Express', 'PostgreSQL', 'Prisma', 'JWT'],
+    imageCaption: 'Illustrative project overview',
+  },
+  {
+    id: 'portfolio-v1',
+    name: 'Personal Portfolio v1',
+    icon: 'sparkles',
+    headline: 'A cosmic portfolio with a solar-system theme and motion-led storytelling.',
+    description: 'The first version of my portfolio: a star-field landing page with planet visuals, a resume download, and project links. Built with React, Vite, and Three.js, it introduced the dark, motion-led style that the current site still builds on.',
+    role: 'Frontend Developer',
+    year: '2026',
+    image: '/images/portfolio-live.jpg',
+    imageAlt: 'Screenshot of the Personal Portfolio v1 hero with a starry background and planet',
+    aspectRatio: '4 / 3',
+    url: 'https://portfolio-liart-two-pud1w3533c.vercel.app/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/Portfolio-Site',
+    weekLabel: 'Portfolio v1',
+    technologies: ['React', 'Vite', 'Three.js', 'CSS', 'JavaScript'],
+    imageCaption: 'Live project preview',
+  },
+  {
+    id: 'aceout-app',
+    name: 'ACEout Student App',
+    icon: 'flask',
+    headline: 'Offline NCERT labs with 3D benches, realistic instruments, and teacher-hosted quizzes.',
+    description: 'An Expo and React Native app where students run NCERT physics and biology experiments on 3D lab benches, record readings with least-count and significant-figure rules, and join live quizzes. Seeded instrument errors simulate zero error, parallax, and stopwatch lag.',
+    role: 'Mobile Developer',
+    year: '2026',
+    image: '/images/aceout.svg',
+    imageAlt: 'Illustrative overview of the ACEout student app with an inclined-plane lab',
+    aspectRatio: '4 / 3',
+    url: '',
+    repositoryUrl: 'https://github.com/Aditya7pandey/ACEout',
+    weekLabel: 'React Native + 3D',
+    technologies: ['React Native', 'Expo', 'Three.js', 'react-three-fiber', 'AsyncStorage'],
+    imageCaption: 'Illustrative project overview',
+  },
+  {
+    id: 'taskflow-api',
+    name: 'TaskFlow API',
+    icon: 'layers',
+    headline: 'The real-time backend behind TaskFlow — auth, workspaces, tasks, and live events.',
+    description: 'A Node.js and Express API with MongoDB persistence, Redis-backed sessions, JWT authentication, role-based access, and Socket.IO updates. It powers the TaskFlow client and runs independently on Render.',
+    role: 'Backend Developer',
+    year: '2026',
+    image: '/images/taskflow.svg',
+    imageAlt: 'Illustrative overview of the TaskFlow workspace',
+    aspectRatio: '4 / 3',
+    url: 'https://taskflow-odak.onrender.com/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/TaskFlow',
+    weekLabel: 'Backend + Real-time',
+    technologies: ['Node.js', 'Express', 'MongoDB', 'Redis', 'Socket.IO', 'JWT'],
+    imageCaption: 'Illustrative project overview',
+  },
+  {
+    id: 'weather-api',
+    name: 'Weather Dashboard API',
+    icon: 'chart',
+    headline: 'A secure weather and alerts API behind the Weather Dashboard.',
+    description: 'An Express and MongoDB service that proxies OpenWeatherMap, stores per-user favorites and alert history, and serves JWT-protected auth, settings, and forecast endpoints. Deployed on Render with a health check and automated tests.',
+    role: 'Backend Developer',
+    year: '2026',
+    image: '/images/weather-dashboard.svg',
+    imageAlt: 'Illustrative overview of Weather Dashboard with forecast charts',
+    aspectRatio: '4 / 3',
+    url: 'https://weather-application-s73i.onrender.com/',
+    repositoryUrl: 'https://github.com/joshipriyanshu125/Weather-Application',
+    weekLabel: 'API + Data',
+    technologies: ['Node.js', 'Express', 'MongoDB', 'OpenWeatherMap', 'JWT', 'REST APIs'],
+    imageCaption: 'Illustrative project overview',
+  },
 ];
 
-export const certifications = [
-  { name: 'Web Developer Internship Certificate', issuer: 'InternCareerPath', year: '6 Weeks' },
-  { name: 'Back End Development and APIs', issuer: 'freeCodeCamp' },
-  { name: 'JavaScript Algorithms and Data Structures', issuer: 'freeCodeCamp' },
-  { name: 'Graphethon Certificate', issuer: 'Graphic Era Deemed to be University', year: '2025' }
-];
-
-export const achievements = [
-  { title: 'Finalist — Hack the Future 3.0', detail: 'Finalist at Hack the Future 3.0 National Level Hackathon.' },
-  { title: 'Top 25 — Graphethon', detail: 'Secured a Top 25 position in Graphethon among participants across India.' },
-  { title: 'Hackathons & Competitions', detail: 'Participant in Smart India Hackathon (SIH) 2024, NASA Hackathon 2024, and other hackathons, delivering full-stack solutions under tight deadlines.' },
-  { title: 'Letter of Recommendation — InternCareerPath', detail: 'Earned a Letter of Recommendation from InternCareerPath for Web Developer Intern performance.' }
-];
-
-export const milestones = [
-  ['2027 (Expected)', 'B.Tech in Computer Science & Engineering (CGPA: 7.3/10)', 'Birla Institute of Applied Sciences, Bhimtal. Relevant Coursework: Data Structures & Algorithms, Database Management Systems, Operating Systems, Computer Networks, Object-Oriented Programming, Software Engineering.'],
-  ['Experience', 'Web Developer Intern — InternCareerPath (6 Weeks)', 'Designed and developed 2 web projects during a 6-week internship and earned both an Internship Certificate and a Letter of Recommendation for the quality of work.'],
-  ['Experience', 'Independent Full-Stack Developer — Project Experience', 'Designed and developed 4 production-style full-stack and mobile applications (MERN, React Native) with 20+ REST API endpoints, role-based access controls, database schemas, and LLM integrations.'],
-  ['2025', 'Finalist — Hack the Future 3.0', 'Finalist at Hack the Future 3.0 National Level Hackathon.'],
-  ['2025', 'Top 25 — Graphethon (National Rank)', 'Secured a Top 25 position in Graphethon among participants across India and earned the Graphethon Certificate (Graphic Era Deemed to be University, 2025).'],
-  ['2024', 'Smart India Hackathon & NASA Hackathon 2024', 'Participant in Smart India Hackathon (SIH) 2024, NASA Hackathon 2024, and other hackathons, delivering full-stack solutions under tight deadlines.'],
-  ['Certifications', 'freeCodeCamp & Internship Certifications', 'Web Developer Internship Certificate (InternCareerPath, 6 Weeks), Back End Development and APIs (freeCodeCamp), JavaScript Algorithms and Data Structures (freeCodeCamp), and Graphethon Certificate (2025).'],
-  ['2021 – 2023', 'St. Lawrence Sr. Sec. School, Haldwani', 'Senior Secondary (Class XII), CBSE — 86% (2023) | Secondary (Class X), CBSE — 88% (2021).']
-];
+export const about = {
+  paragraphs: [
+    'I’m Priyanshu Joshi, a final-year Computer Science student at Birla Institute of Applied Sciences in Bhimtal, Uttarakhand. I build full-stack web applications with the MERN stack and explore how AI can make them more useful.',
+    'My project experience spans responsive React interfaces, React Native mobile apps, REST APIs, authentication, and MongoDB data models. I enjoy connecting the pieces of an application, from the first screen to the backend that supports it.',
+    'I’m interested in generative AI, RAG, and AI agents, with hands-on experience integrating LLM APIs. Hackathons have helped me practice teamwork, problem solving, and building full-stack applications under tight time constraints.',
+  ],
+  experience: [
+    {
+      name: 'Web Developer Intern',
+      role: 'InternCareerPath',
+      period: '6 Weeks',
+      icon: 'briefcase',
+      details: [
+        'Designed and developed two web projects during a six-week internship.',
+        'Earned a Letter of Recommendation for the quality of the work delivered.',
+      ],
+    },
+    {
+      name: 'Independent Full-Stack Developer',
+      role: 'Project Experience',
+      period: '',
+      icon: 'code',
+      details: [
+        'Built full-stack web and mobile applications using the MERN stack and React Native.',
+        'Developed 20+ REST API endpoints with JWT authentication and role-based access control.',
+        'Designed MongoDB schemas and responsive user interfaces for web and mobile experiences.',
+        'Integrated LLM-powered features into full-stack applications.',
+      ],
+    },
+  ],
+  education: [
+    {
+      name: 'Birla Institute of Applied Sciences — Bhimtal, India',
+      role: 'B.Tech in Computer Science and Engineering',
+      period: 'Expected 2027',
+      initial: 'B',
+      details: [
+        'CGPA: 7.3/10',
+        'Coursework: Data Structures and Algorithms, DBMS, Operating Systems, Computer Networks, Object-Oriented Programming, and Software Engineering.',
+      ],
+    },
+    {
+      name: 'St. Lawrence Sr. Sec. School — Haldwani, Uttarakhand',
+      role: 'Class XII — CBSE',
+      period: '2023',
+      initial: 'S',
+      details: ['Score: 86%'],
+    },
+    {
+      name: 'St. Lawrence Sr. Sec. School — Haldwani, Uttarakhand',
+      role: 'Class X — CBSE',
+      period: '2021',
+      initial: 'S',
+      details: ['Score: 88%'],
+    },
+  ],
+  skills: [
+    'MERN & Full-Stack Development',
+    'REST API Development',
+    'Authentication & Authorization',
+    'Responsive UI Design',
+    'React Native Mobile Development',
+    'AI & LLM Integration',
+    'Database Design',
+    'Frontend Development',
+    'Real-Time Web Applications',
+  ],
+  stack: [
+    { name: 'JavaScript', color: '#c19c19', symbol: 'javascript' },
+    { name: 'React', color: '#1fb6cb', symbol: 'react' },
+    { name: 'React Native', color: '#168dba', symbol: 'react-native' },
+    { name: 'Node.js', color: '#43853d', symbol: 'nodejs' },
+    { name: 'Express.js', color: '#444444', symbol: 'express' },
+    { name: 'MongoDB', color: '#418a38', symbol: 'mongodb' },
+    { name: 'Python', color: '#3776ab', symbol: 'python' },
+    { name: 'Java', color: '#b76535', symbol: 'java' },
+    { name: 'SQL', color: '#4479a1', symbol: 'sql' },
+    { name: 'Tailwind CSS', color: '#249bbd', symbol: 'tailwindcss' },
+    { name: 'Git', color: '#d8583e', symbol: 'git' },
+    { name: 'GitHub', color: '#181717', symbol: 'github' },
+    { name: 'Vite', color: '#8060c9', symbol: 'vite' },
+    { name: 'Vercel', color: '#0a0a0a', symbol: 'vercel' },
+    { name: 'Gemini API', color: '#6682cc', symbol: 'gemini' },
+  ],
+  technicalSkills: [
+    { category: 'Languages', items: ['JavaScript', 'TypeScript', 'Python', 'Java', 'SQL'] },
+    { category: 'Frontend', items: ['React.js', 'React Native', 'HTML5', 'CSS3', 'Tailwind CSS', 'Redux Toolkit', 'React Router', 'Vite'] },
+    { category: 'Backend', items: ['Node.js', 'Express.js', 'REST APIs', 'JWT', 'Socket.IO', 'Authentication', 'Authorization'] },
+    { category: 'Databases', items: ['MongoDB', 'MongoDB Atlas', 'Mongoose', 'MySQL', 'PostgreSQL', 'Prisma'] },
+    { category: 'AI / Generative AI', items: ['LLM APIs', 'Prompt Engineering', 'RAG', 'AI Agents', 'LLM Integration', 'OpenAI API', 'Gemini API', 'OpenRouter'] },
+    { category: 'Tools & Deployment', items: ['Git', 'GitHub', 'Postman', 'Cloudinary', 'Expo', 'three.js', 'Vercel', 'Render', 'VS Code'] },
+    { category: 'Core Concepts', items: ['DSA', 'OOP', 'DBMS', 'OS', 'Computer Networks', 'Software Development'] },
+  ],
+  softSkills: ['Leadership', 'Team Collaboration', 'Problem Solving', 'Communication', 'Adaptability'],
+  certifications: [
+    'Finalist — Hack the Future 3.0 National Level Hackathon',
+    'Back End Development and APIs — freeCodeCamp',
+    'JavaScript Algorithms and Data Structures — freeCodeCamp',
+    'Graphethon Certificate — Graphic Era Deemed to be University, 2025',
+  ],
+  achievements: [
+    'Finalist at Hack the Future 3.0, a national-level hackathon.',
+    'Placed in the Top 25 across India at Graphethon.',
+    'Participated in SIH 2024, NASA Hackathon 2024, and other hackathons, building full-stack applications under tight time constraints.',
+  ],
+  photos: [
+    { src: '/images/leaves.jpg', alt: 'Green leaves — decorative moodboard photo' },
+    { src: '/images/lake.jpg', alt: 'Mountain lake — decorative moodboard photo' },
+    { src: '/images/priyanshu-portrait.png', alt: 'Portrait of Priyanshu Joshi' },
+    { src: '/images/forest.jpg', alt: 'Forest sunlight — decorative moodboard photo' },
+    { src: '/images/ocean.jpg', alt: 'Ocean waves — decorative moodboard photo' },
+    { src: '/images/desk.jpg', alt: 'Creative workspace — decorative moodboard photo' },
+  ],
+};

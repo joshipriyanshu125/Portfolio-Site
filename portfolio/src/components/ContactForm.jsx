@@ -63,14 +63,14 @@ export default function ContactForm() {
         setFormData({ name: '', email: '', message: '' });
       } else {
         throw new Error(
-          data.message || 'Failed to send message. Please try emailing directly.'
+          data.message || 'Could not send your message. Please try emailing directly.'
         );
       }
     } catch (err) {
       console.error('Contact form submission error:', err);
       setStatus('error');
       setErrorMessage(
-        err.message || 'Transmission failed. Please try emailing directly.'
+        err.message || 'Something went wrong. Please try emailing directly.'
       );
     }
   };
@@ -81,17 +81,17 @@ export default function ContactForm() {
         <div className="success-icon-badge">
           <Check size={22} />
         </div>
-        <h3>Transmission Delivered!</h3>
+        <h3>Message sent</h3>
         <p>
-          Thank you for reaching out! Your message has been sent directly to{' '}
-          <strong>{profile.email}</strong>. Priyanshu will get back to you as soon as possible.
+          Thanks for reaching out. Your message has been sent to{' '}
+          <strong>{profile.email}</strong>. Priyanshu will get back to you soon.
         </p>
         <button
           className="button outline-pill"
           type="button"
           onClick={() => setStatus('idle')}
         >
-          Send another transmission <Send size={14} />
+          Send another message <Send size={14} />
         </button>
       </div>
     );
@@ -139,7 +139,7 @@ export default function ContactForm() {
         <textarea
           required
           name="message"
-          placeholder="Tell me about your project or inquiry..."
+          placeholder="Tell me a little about what you’re working on..."
           rows="4"
           value={formData.message}
           onChange={handleChange}
@@ -154,11 +154,11 @@ export default function ContactForm() {
       >
         {status === 'submitting' ? (
           <>
-            <span className="spinner-loading">⏳</span> Transmitting...
+            <span className="spinner-loading">⏳</span> Sending...
           </>
         ) : (
           <>
-            Send transmission <Send />
+            Send message <Send />
           </>
         )}
       </button>

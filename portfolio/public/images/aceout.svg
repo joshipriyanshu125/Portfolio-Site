@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative overview of ACEout Virtual Labs</title>
+  <desc id="desc">Original illustrative artwork showing a mobile virtual lab bench with an inclined plane experiment, a teacher admin panel, and a live quiz card. This is a concept cover, not an application screenshot.</desc>
+  <defs>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eef5f1"/>
+      <stop offset="1" stop-color="#d5e6df"/>
+    </linearGradient>
+    <linearGradient id="bench" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#294b3e"/>
+      <stop offset="1" stop-color="#152a22"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="15" stdDeviation="16" flood-color="#143127" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#mint)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="48" y="66" fill="#20352d" font-family="Georgia, 'Times New Roman', serif" font-size="34">ACEout Virtual Labs</text>
+    <text x="49" y="94" fill="#637a70" font-size="14">NCERT experiments, on a phone.</text>
+    <rect x="642" y="46" width="110" height="32" rx="16" fill="none" stroke="#adc4b9"/>
+    <text x="697" y="66" fill="#567163" text-anchor="middle" font-size="11" letter-spacing="1">EDTECH + 3D</text>
+
+    <rect x="44" y="132" width="712" height="384" rx="20" fill="#182b23" filter="url(#shadow)"/>
+
+    <rect x="60" y="148" width="244" height="352" rx="12" fill="#f3f7f4"/>
+    <rect x="60" y="148" width="66" height="352" rx="12" fill="#20382f"/>
+    <rect x="60" y="188" width="66" height="312" fill="#20382f"/>
+    <circle cx="93" cy="173" r="12" fill="#7fb79d"/>
+    <path d="m88 173 3 3 6-7" fill="none" stroke="#16271f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#8fa99c" font-size="8" text-anchor="middle">
+      <text x="93" y="218">HOME</text>
+      <text x="93" y="252">CLASSES</text>
+      <text x="93" y="286">LABS</text>
+      <text x="93" y="320">QUIZZES</text>
+      <text x="93" y="354">REPORTS</text>
+    </g>
+    <rect x="76" y="268" width="34" height="22" rx="6" fill="#3c5f4f"/>
+    <text x="145" y="176" fill="#23392f" font-size="13" font-weight="700">Teacher portal</text>
+    <text x="145" y="193" fill="#82988d" font-size="9">Class 11 · Section A</text>
+    <rect x="142" y="210" width="146" height="54" rx="8" fill="#e3eee8"/>
+    <text x="152" y="230" fill="#49685b" font-size="9" letter-spacing=".8">ASSIGNED LABS</text>
+    <text x="152" y="252" fill="#20382f" font-size="20" font-weight="700">06</text>
+    <text x="206" y="251" fill="#6d887a" font-size="9">3 submitted</text>
+    <rect x="142" y="272" width="146" height="54" rx="8" fill="#e3eee8"/>
+    <text x="152" y="292" fill="#49685b" font-size="9" letter-spacing=".8">AVG. SCORE</text>
+    <text x="152" y="314" fill="#20382f" font-size="20" font-weight="700">82%</text>
+    <text x="206" y="313" fill="#6d887a" font-size="9">+6 this week</text>
+    <text x="142" y="350" fill="#49685b" font-size="9" letter-spacing=".8">RECENT SUBMISSIONS</text>
+    <g>
+      <rect x="142" y="360" width="146" height="30" rx="7" fill="#fbfdfb" stroke="#dce8e1"/>
+      <circle cx="156" cy="375" r="6" fill="#9dc8b2"/>
+      <text x="168" y="378" fill="#4c6659" font-size="9">Incline lab · Ananya</text>
+      <rect x="142" y="397" width="146" height="30" rx="7" fill="#fbfdfb" stroke="#dce8e1"/>
+      <circle cx="156" cy="412" r="6" fill="#c5d8a4"/>
+      <text x="168" y="415" fill="#4c6659" font-size="9">pH lab · Rohan</text>
+      <rect x="142" y="434" width="146" height="30" rx="7" fill="#fbfdfb" stroke="#dce8e1"/>
+      <circle cx="156" cy="449" r="6" fill="#a6c5d8"/>
+      <text x="168" y="452" fill="#4c6659" font-size="9">Optics lab · Meera</text>
+    </g>
+
+    <rect x="322" y="162" width="182" height="322" rx="26" fill="#0d1713" stroke="#466254" stroke-width="2"/>
+    <rect x="332" y="176" width="162" height="292" rx="17" fill="#f7faf6"/>
+    <rect x="380" y="168" width="66" height="6" rx="3" fill="#31473c"/>
+    <text x="348" y="198" fill="#7b9287" font-size="8" letter-spacing="1">CLASS 11 PHYSICS</text>
+    <text x="348" y="217" fill="#21382e" font-size="13" font-weight="700">Inclined plane</text>
+    <rect x="344" y="228" width="138" height="120" rx="10" fill="url(#bench)"/>
+    <path d="M356 330 470 276v54Z" fill="#3f6353"/>
+    <path d="M356 330 470 276" stroke="#a9cdb9" stroke-width="2"/>
+    <rect x="404" y="292" width="18" height="12" rx="2" transform="rotate(-24 413 298)" fill="#e1bd6d"/>
+    <circle cx="414" cy="304" r="3" fill="#f6e3ae"/>
+    <path d="m419 281 12 16" stroke="#94bba6" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text x="356" y="343" fill="#8db5a0" font-size="7">0 cm</text>
+    <text x="452" y="288" fill="#8db5a0" font-size="7">30 cm</text>
+    <rect x="344" y="358" width="66" height="36" rx="7" fill="#e8f0eb"/>
+    <circle cx="360" cy="376" r="9" fill="none" stroke="#4d7561" stroke-width="2"/>
+    <path d="M360 370v7l5 3" fill="none" stroke="#4d7561" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="375" y="374" fill="#557264" font-size="7">STOPWATCH</text>
+    <text x="375" y="384" fill="#7d9589" font-size="7">00:02.41</text>
+    <rect x="416" y="358" width="66" height="36" rx="7" fill="#e8f0eb"/>
+    <path d="M428 381h44M430 377v8M436 378v6M442 377v8M448 378v6M454 377v8M460 378v6M466 377v8M436 384h30" stroke="#4d7561" stroke-width="1.2" stroke-linecap="round"/>
+    <text x="428" y="374" fill="#557264" font-size="7">METRE SCALE</text>
+    <rect x="344" y="402" width="138" height="26" rx="7" fill="#20382f"/>
+    <text x="413" y="419" fill="#d9ecdf" font-size="8" text-anchor="middle">LEAST COUNT 0.1 cm</text>
+    <text x="348" y="448" fill="#7b9287" font-size="8" letter-spacing=".8">OBSERVATIONS</text>
+    <g fill="#5b7768" font-size="8">
+      <text x="348" y="464">Trial 1</text><text x="444" y="464">1.24 s</text>
+      <text x="348" y="478">Trial 2</text><text x="444" y="478">1.26 s</text>
+      <text x="348" y="492">Trial 3</text><text x="444" y="492">1.25 s</text>
+    </g>
+
+    <rect x="520" y="148" width="220" height="352" rx="12" fill="#f3f7f4"/>
+    <text x="540" y="176" fill="#23392f" font-size="13" font-weight="700">Live quiz</text>
+    <rect x="540" y="188" width="86" height="22" rx="11" fill="#dcebe2"/>
+    <circle cx="552" cy="199" r="3" fill="#4d8c6d"/>
+    <text x="561" y="202" fill="#3d6b53" font-size="8" letter-spacing=".8">IN SESSION</text>
+    <text x="540" y="232" fill="#7b9287" font-size="8" letter-spacing=".8">JOIN CODE</text>
+    <text x="540" y="268" fill="#20382f" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="4">482 915</text>
+    <path d="M540 284h180" stroke="#dce8e1"/>
+    <text x="540" y="306" fill="#4c6659" font-size="10" font-weight="600">Question 4 of 5</text>
+    <rect x="540" y="316" width="180" height="6" rx="3" fill="#e1ebe5"/>
+    <rect x="540" y="316" width="144" height="6" rx="3" fill="#6fa78a"/>
+    <text x="540" y="342" fill="#334d40" font-size="10">Which quantity does the</text>
+    <text x="540" y="356" fill="#334d40" font-size="10">slope of a velocity–time</text>
+    <text x="540" y="370" fill="#334d40" font-size="10">graph represent?</text>
+    <g>
+      <rect x="540" y="382" width="180" height="27" rx="7" fill="#e5f0ea" stroke="#8db8a2"/>
+      <text x="551" y="400" fill="#3b624d" font-size="9">A · Acceleration</text>
+      <rect x="540" y="417" width="180" height="27" rx="7" fill="#fbfdfb" stroke="#dce8e1"/>
+      <text x="551" y="435" fill="#5c7768" font-size="9">B · Displacement</text>
+      <rect x="540" y="452" width="180" height="27" rx="7" fill="#fbfdfb" stroke="#dce8e1"/>
+      <text x="551" y="470" fill="#5c7768" font-size="9">C · Momentum</text>
+    </g>
+
+    <text x="48" y="557" fill="#718b7e" font-size="10" letter-spacing="1.4">ORIGINAL ILLUSTRATIVE ARTWORK</text>
+    <text x="752" y="557" fill="#718b7e" font-size="11" text-anchor="end">04 / EDTECH</text>
+  </g>
+</svg>

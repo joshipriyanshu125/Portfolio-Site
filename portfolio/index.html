@@ -1,1 +1,21 @@
-<div id="root"></div><script type="module" src="/src/main.jsx"></script>
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="description" content="Priyanshu Joshi — MERN Stack Developer and final-year Computer Science student. Explore full-stack, AI, and 3D projects built with React, Node.js, and MongoDB." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Priyanshu Joshi — MERN Stack Developer</title>
+    <script>
+      try {
+        const saved = localStorage.getItem('portfolio-theme');
+        document.documentElement.dataset.theme = saved === 'light' ? 'light' : 'dark';
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
